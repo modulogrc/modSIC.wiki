@@ -1,4 +1,4 @@
-Download the installer and double click it to begin the installation.
+[Download the installer] (https://github.com/modulogrc/modSIC/downloads) and double click it to begin the installation.
 
 The welcome screen will appear. Click "Next".
 
