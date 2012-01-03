@@ -39,7 +39,7 @@ Next, go to configuration>system.serviceModel>services>service>host>baseAddresse
   </system.serviceModel>
 ```
 
-## ModSIC can use an SSL connection
+## Using a SSL connection
 
 To use SSL, the system administrator needs to register a certificate on the correct port (port 8443 is used in this example).
 
@@ -91,9 +91,9 @@ _These lines are already in the app.conf file. Simply comment the HTTP <system.s
 **Next, restart the service for the changes to take effect.**
 
 ## Changing modSIC's Collector Service Username/Password
-The default username and password for modSIC are admin/Pa$$w@rd. The password is stored as a hash in app.conf. The UsersSectionBuilder utility can add, remove, and change passwords in this file. Users can also generate a new username/password pair and insert them manually in app.conf.
+The default username and password for modSIC are admin/Pa$$w@rd. The password is stored as a hash in app.conf. The **UsersSectionBuilder **utility can add, remove, and change passwords in this file. Users can also generate a new username/password pair and insert them manually in app.conf.
 
-```
+
 USAGE:
   UsersSectionBuilder username password
     Shows XML element to add manually to app.config
@@ -102,7 +102,7 @@ USAGE:
     (Or changes password if username exists)
   UsersSectionBuilder username /DEL <app-config-file-path>
     Deletes username from app.config
-```
+
 
 For example, below is the output of the command UserSectionBuilder jcastro 12345:
 
@@ -127,11 +127,11 @@ line beginning with '<add name...' and add it under the existing one.
 ## Enabling RavenDB's Web Interface
 ModSIC uses RavenDB to store assessment requests and results.
 
-By default, the web interface of embedded RavenDB is disabled.
+By default, the web interface of embedded RavenDB is **disabled**.
 
-RavenDB and modSIC work without requiring the web interface. For an accurate debug operation, it can be enabled in app.conf in the section under <installation directory>\CollectorServerConsole.
+RavenDB and modSIC work without requiring the web interface. For an accurate debug operation, it can be enabled in **app.con**f in the section under **<installation directory>\CollectorServerConsole**.
 
-Under configuration>ServiceConfigurationSection, change the value of ravendb webUIEnabled to true.
+Under configuration>ServiceConfigurationSection, change the value of ravendb webUIEnabled to **true**.
 
 ```
 <configuration>
@@ -143,6 +143,6 @@ Under configuration>ServiceConfigurationSection, change the value of ravendb web
 </configuration>
 ```
 
-Don't forget to select a value for webUIPort even if ravendb webUIEnabled="false".
+Don't forget to select a value for _webUIPort _even if _ravendb webUIEnabled="false"_.
 
-Restart the service for the changes to take effect.
+**Restart the service for the changes to take effect.**
