@@ -5,13 +5,13 @@ We are transfering our Wikipages to Github.
 
 * System Requirements
 * Installation
-* How to Setup modSIC and Get It Running
+** How to Setup modSIC and Get It Running
 * Architecture
 * API (Service Operations)
-* Connector (.NET) API
-* HTTP (WCF) API
-* Contract
-* Methods
+** Connector (.NET) API
+** HTTP (WCF) API
+*** Contract
+*** Methods
 * Probes: OVAL Tests Supported
 * modSIC Clients
 * Client Console
@@ -19,4 +19,4 @@ We are transfering our Wikipages to Github.
 * Target Machines Configuration
 * ToDo
 * Know Issues
-1. References
+* References
