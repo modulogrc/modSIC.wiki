@@ -2,7 +2,7 @@
 
 ## Operating System
 
-Currently the modSIC service only runs on Microsoft Windows operating systems. In the future other operating systems will be supported, making the project's code compatible with the Mono framework. (_To help with this migration, please [contact us] (mailto:modsic@modulo.com))
+Currently the modSIC service only runs on Microsoft Windows operating systems. In the future other operating systems will be supported, making the project's code compatible with the Mono framework. (_To help with this migration, please_ [contact us] (mailto:modsic@modulo.com))
 modSIC Service was tested running on the following OS (both 32 and 64 bits releases):
 
 * Microsoft Windows XP (Home/Professional Editions)
