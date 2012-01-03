@@ -51,6 +51,7 @@ netsh http add sslcert ipport=0.0.0.0:8443 certhash=[CERTIFICATE_THUMBPRINT] app
 
 To use an HTTPS connection instead of HTTP, replace the entire <system.serviceModel> session from your app.config file with:
 
+``` xml
 <system.serviceModel>
     <services>
       <service name="Modulo.Collect.Service.CollectService" behaviorConfiguration="CollectorServerBehavior">
@@ -83,6 +84,7 @@ To use an HTTPS connection instead of HTTP, replace the entire <system.serviceMo
       </wsHttpBinding>
     </bindings>
   </system.serviceModel>
+```
 
 These lines are already in the app.conf file. Simply comment the HTTP <system.serviceModel> session and uncomment the HTTPS session.
 
@@ -102,6 +104,7 @@ USAGE:
 
 For example, below is the output of the command UserSectionBuilder jcastro 12345:
 
+```xml
 <configuration>
 ...
 <UsersSection>
@@ -111,6 +114,7 @@ For example, below is the output of the command UserSectionBuilder jcastro 12345
 </UsersSection>
 ...
 </configuration>
+```
 
 Copy the above text and replace the default UsersSection section in the
 modSIC configuration file.
@@ -127,6 +131,7 @@ RavenDB and modSIC work without requiring the web interface. For an accurate deb
 
 Under configuration>ServiceConfigurationSection, change the value of ravendb webUIEnabled to true.
 
+```
 <configuration>
 ...
   <ServiceConfigurationSection>
@@ -134,6 +139,7 @@ Under configuration>ServiceConfigurationSection, change the value of ravendb web
   </ServiceConfigurationSection>
 ...
 </configuration>
+```
 
 Don't forget to select a value for webUIPort even if ravendb webUIEnabled="false".
 
