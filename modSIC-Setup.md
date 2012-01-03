@@ -3,9 +3,9 @@
 By default, modSIC only accepts HTTP connections over port 1024.
 
 
-To configure the service's IP address (or host name) and select which port it will run on, edit the **app.config** file in the **_installation directory_\CollectorServerConsole** folder. 
+To configure the service's IP address (or host name) and select which port it will run on, edit the **app.config** file in the **```<installation directory>\CollectorServerConsole```** folder. 
 
-Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: add baseAddress="pathtoservice"/. See below for the default HTTP configuration:
+Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: ```<add baseAddress="<pathtoservice>"/>```. See below for the default HTTP configuration:
 
 ``` xml
   <system.serviceModel>
@@ -49,7 +49,7 @@ Open Command Prompt and enter the following command (replacing CERTIFICATE_THUMB
 netsh http add sslcert ipport=0.0.0.0:8443 certhash=[CERTIFICATE_THUMBPRINT] appid={1f465736-118b-443a-a931-25c0ddde417c} 
 ```
 
-To use an HTTPS connection instead of HTTP, replace the entire _system.serviceModel_ session from your app.config file with:
+To use an HTTPS connection instead of HTTP, replace the entire ```<system.serviceModel>``` session from your app.config file with:
 
 ``` xml
 <system.serviceModel>
@@ -86,23 +86,23 @@ To use an HTTPS connection instead of HTTP, replace the entire _system.serviceMo
   </system.serviceModel>
 ```
 
-_These lines are already in the app.conf file. Simply comment the HTTP _system.serviceModel_ session and uncomment the HTTPS session._
+_These lines are already in the app.conf file. Simply comment the HTTP ```<system.serviceModel>``` session and uncomment the HTTPS session._
 
 **Next, restart the service for the changes to take effect.**
 
 ## Changing modSIC's Collector Service Username/Password
-The default username and password for modSIC are admin/Pa$$w@rd. The password is stored as a hash in app.conf. The **UsersSectionBuilder **utility can add, remove, and change passwords in this file. Users can also generate a new username/password pair and insert them manually in app.conf.
+The default username and password for modSIC are ```admin/Pa$$w@rd```. The password is stored as a hash in app.conf. The **UsersSectionBuilder** utility can add, remove, and change passwords in this file. Users can also generate a new ```username/password``` pair and insert them manually in app.conf.
 
-
+```
 USAGE:
   UsersSectionBuilder username password
     Shows XML element to add manually to app.config
-  UsersSectionBuilder username password ```<app-config-file-path>```
+  UsersSectionBuilder username password <app-config-file-path>
     Adds a username/password to app.config
     (Or changes password if username exists)
   UsersSectionBuilder username /DEL <app-config-file-path>
     Deletes username from app.config
-
+```
 
 For example, below is the output of the command UserSectionBuilder jcastro 12345:
 
