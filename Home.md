@@ -5,13 +5,13 @@ At the moment access our documentation pages at: [Codeplex](http://modsic.codepl
 
 * System Requirements
 * Installation
-** How to Setup modSIC and Get It Running
+1. How to Setup modSIC and Get It Running
 * Architecture
 * API (Service Operations)
-** Connector (.NET) API
-** HTTP (WCF) API
-*** Contract
-*** Methods
+1. Connector (.NET) API
+2. HTTP (WCF) API
+- Contract
+- Methods
 * Probes: OVAL Tests Supported
 * modSIC Clients
 * Client Console
