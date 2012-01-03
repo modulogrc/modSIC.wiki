@@ -31,8 +31,8 @@ Click "Finish" to close the screen.
 In certain scenarios modSIC is currently having issues with Windows UAC. If you received an "Acess Denied" error during modSIC installation, please follow the steps below:
 * Open Windows Command Prompt with administrative privileges.
 
-Image7
+![Command Prompt as Admin.png](http://www.modsic.org/images/installer/CommandPromptAsAdmin.png)
 
 * Run the modSIC installer directly from the command prompt:
 
-Image8
+![Running modsic through Windows shell.png](http://www.modsic.org/images/installer/RunningModsicThroughWindowsShell.png)
