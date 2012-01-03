@@ -8,7 +8,7 @@ To configure the service's IP address (or host name) and select which port it wi
 
 Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: <add baseAddress="<pathtoservice>"/>. See below for the default HTTP configuration:
 
-```c#
+```xml
   <system.serviceModel>
     <services>
       <service name="Modulo.Collect.Service.CollectService" behaviorConfiguration="CollectorServerBehavior">
