@@ -1,6 +1,6 @@
 # Things we are planning to work on:
 
-**The following features are planned for future releases. Anyone interested in helping with one of these topics, please_ [contact us] (mailto:modsic@modulo.com)**:
+**The following features are planned for future releases. Anyone interested in helping with one of these topics, please  [contact us] (mailto:modsic@modulo.com)**:
 
 * modSIC Service Mono Framework compatibility
 * Portability (modSIC Service and clients) to Unix-like systems
