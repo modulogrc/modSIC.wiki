@@ -2,13 +2,12 @@
 ## Configuring modSIC's Address and Port
 By default, modSIC only accepts HTTP connections over port 1024.
 
-test [[Installation]]
 
 To configure the service's IP address (or host name) and select which port it will run on, edit the **app.config** file in the **<installation directory>\CollectorServerConsole** folder. 
 
 Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: <add baseAddress="<pathtoservice>"/>. See below for the default HTTP configuration:
 
-```xml
+``` xml
   <system.serviceModel>
     <services>
       <service name="Modulo.Collect.Service.CollectService" behaviorConfiguration="CollectorServerBehavior">
@@ -46,8 +45,9 @@ To use SSL, the system administrator needs to register a certificate on the corr
 
 Open Command Prompt and enter the following command (replacing CERTIFICATE_THUMBPRINT with the modSIC certificate thumbprint):
 
+```
 netsh http add sslcert ipport=0.0.0.0:8443 certhash=[CERTIFICATE_THUMBPRINT] appid={1f465736-118b-443a-a931-25c0ddde417c} 
-
+```
 
 To use an HTTPS connection instead of HTTP, replace the entire <system.serviceModel> session from your app.config file with:
 
@@ -86,12 +86,14 @@ To use an HTTPS connection instead of HTTP, replace the entire <system.serviceMo
   </system.serviceModel>
 ```
 
-These lines are already in the app.conf file. Simply comment the HTTP <system.serviceModel> session and uncomment the HTTPS session.
+_These lines are already in the app.conf file. Simply comment the HTTP <system.serviceModel> session and uncomment the HTTPS session._
 
-Next, restart the service for the changes to take effect.
-Changing modSIC's Collector Service Username/Password
+**Next, restart the service for the changes to take effect.**
+
+## Changing modSIC's Collector Service Username/Password
 The default username and password for modSIC are admin/Pa$$w@rd. The password is stored as a hash in app.conf. The UsersSectionBuilder utility can add, remove, and change passwords in this file. Users can also generate a new username/password pair and insert them manually in app.conf.
 
+```
 USAGE:
   UsersSectionBuilder username password
     Shows XML element to add manually to app.config
@@ -100,7 +102,7 @@ USAGE:
     (Or changes password if username exists)
   UsersSectionBuilder username /DEL <app-config-file-path>
     Deletes username from app.config
-
+```
 
 For example, below is the output of the command UserSectionBuilder jcastro 12345:
 
@@ -122,7 +124,7 @@ modSIC configuration file.
 Alternatively, if you want to keep the existing username, simply copy the
 line beginning with '<add name...' and add it under the existing one.
 
-Enabling RavenDB's Web Interface
+## Enabling RavenDB's Web Interface
 ModSIC uses RavenDB to store assessment requests and results.
 
 By default, the web interface of embedded RavenDB is disabled.
