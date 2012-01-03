@@ -3,9 +3,9 @@
 By default, modSIC only accepts HTTP connections over port 1024.
 
 
-To configure the service's IP address (or host name) and select which port it will run on, edit the **app.config** file in the **<installation directory>\CollectorServerConsole** folder. 
+To configure the service's IP address (or host name) and select which port it will run on, edit the **app.config** file in the **installation directory\CollectorServerConsole** folder. 
 
-Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: <add baseAddress="<pathtoservice>"/>. See below for the default HTTP configuration:
+Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: add baseAddress="pathtoservice"/. See below for the default HTTP configuration:
 
 ``` xml
   <system.serviceModel>
