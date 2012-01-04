@@ -1,4 +1,3 @@
-
 modSIC Service supports the following Oval Objects:
 
 
@@ -54,5 +53,6 @@ modSIC Service supports the following Oval Objects:
 * windows.sid_sid
 * windows.metabase
 
-**To develop a new probe to support another OVAL_test on modSIC, please contact us.**
+**To develop a new probe to support another OVAL_test on modSIC, please [contact us] (mailto:modsic@modulo.com).**
+
 Here you can access a full list of OVAL Objects in the latest version of OVAL: [OVAL Language Documentation](http://oval.mitre.org/language/)
