@@ -72,10 +72,11 @@ Send a synchronous collection request to a Cisco iOS machine with the connection
 
 Examples of preconfigured parameters in ClientConsole.exe.config
 
-<ServerSection>    
+```xml
+ <ServerSection>    
     <modSIC address="localhost:1024" username="admin" password="********"/>
                 <collects>
                                <add name="iis" target="10.1.0.777" username="user" password="********"  definitions="C:\OvalDefinitions\iis6-oval.xml"/>
                                <add name="xp" target="10.1.0.666" username="user" password="********" definitions="C:\OvalDefinitions\XP-oval.xml"/>
                 </collects>
-</ServerSection>
+  </ServerSection>```
