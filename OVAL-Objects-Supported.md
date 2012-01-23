@@ -22,7 +22,7 @@ modSIC Service supports the following Oval Objects:
 ### Platform: Linux
 * linux.rpminfo
 
-### Patform: Solaris
+### Platform: Solaris
 * solaris.smf
 
 ### Platform: Windows
