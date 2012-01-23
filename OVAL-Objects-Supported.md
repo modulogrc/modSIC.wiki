@@ -6,6 +6,7 @@ modSIC Service supports the following Oval Objects:
 * independent.sql57
 * independent.variable
 * independent.textfilecontent54
+* independent.textfilecontent
 
 ### Platform: Cisco IOS
 * ios.version55
@@ -31,7 +32,6 @@ modSIC Service supports the following Oval Objects:
 * windows.group_sid
 * windows.auditeventpolicysubcategories
 * windows.group
-* windows.textfilecontent
 * windows.user_sid
 * windows.file
 * windows.wmi57
