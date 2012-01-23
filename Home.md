@@ -1,8 +1,5 @@
 ## We are transfering our Wikipages to Github.
 
-At the moment access our documentation pages at: [Codeplex](http://modsic.codeplex.com/documentation)
-
-
 * System Requirements
 * Installation
 1. How to Setup modSIC and Get It Running
