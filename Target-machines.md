@@ -13,7 +13,7 @@ Start the RPC service and open the necessary ports for this service abd the SMB.
 
 ### For Unix
 Configure SSH Service Daemon to listen at port 22
-Configure the SSH Service to accept a connections made by a user with high privilegies in order to make the assessment.
+Configure the SSH Service to accept a connections made by a user with high privileges in order to make the assessment.
 
 ### For Cisco iOS
 Configure Telnet Service to listen at port 23.
