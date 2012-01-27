@@ -1,6 +1,8 @@
 # Common Issues and Warnings:
 There are some issues with the way modSIC remotely executes assessments that can be fixed in a few simple steps.
 
+***
+
 ## Known Issues for Windows Target Machines:
 ### 1. Error authenticating on Target Machines
 During WMI connection between modSIC Service and the target machine, an error similar to the one for invalid credentials may be displayed.
@@ -62,13 +64,11 @@ The modSIC Service was developed to do remote assessment. So, if the modSIC host
 
 
 ## Known Issues for Unix Target Machines:
---
 
- 
-
- 
+***
 
 ## Known Issues for Cisco iOS Target Machines:
---
+
+***
 
  
