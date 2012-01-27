@@ -48,15 +48,16 @@ This way modSIC can negotiate with different types of Windows machines.
 ***
 
 
-### 2. Trying to do an assessment in the same host where modSIC is installed
+### 2. Trying to run an assessment on the same host where modSIC is installed
 
-We strongly not recommend making an assessment on the same host where modSIC is installed. Many OVAL objects could be collected but there is an issue with WMI Queries that do not work properly on loopback connections.
-According to your OVAL Definitions, you could receive this error message in this scenario:
-
-
-The modSIC Service was developed to do remote assessment. So, if the modSIC host computer is part of your analysis scope, use another OVAL interpreter or even another machine with modSIC to collect data from the other.
+We strongly recommend not performing assessments on the same host where modSIC is installed. A number of objects can be collected, but there is an issue with WMI queries that do not work properly on loopback connections.
+Depending on your OVAL Definitions, you may receive the error message below in this scenario:
 
 ![Loopback assessment](http://www.modsic.org/images/issues/loopback%20_connection.png)
+
+modSIC Service was developed to do remote assessments. If the server where modSIC is installed has been included in the scope of analysis, a separate collector server with modSIC installed or some other OVAL interpreter must be used.
+
+
 
 
 
