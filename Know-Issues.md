@@ -48,7 +48,7 @@ This way modSIC can negotiate with different types of Windows machines.
 ***
 
 
-### 2. Trying to do an assessment in the same host where modSIC ins installed
+### 2. Trying to do an assessment in the same host where modSIC is installed
 
 We strongly not recommend making an assessment on the same host where modSIC is installed. Many OVAL objects could be collected but there is an issue with WMI Queries that do not work properly on loopback connections.
 According to your OVAL Definitions, you could receive this error message in this scenario:
