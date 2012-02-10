@@ -4,7 +4,7 @@
 
 ***
 
-* [System Requirements][System-Requirements]
+* [System Requirements] [System-Requirements]
 * Installation
 1. How to Setup modSIC and Get It Running
 * Architecture
