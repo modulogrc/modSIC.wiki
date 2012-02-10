@@ -2,7 +2,9 @@
 
 **modSIC** is an open source service for assessing assets based on OVAL documents.
 
-* System Requirements
+***
+
+* [System Requirements | System-Requirements]
 * Installation
 1. How to Setup modSIC and Get It Running
 * Architecture
