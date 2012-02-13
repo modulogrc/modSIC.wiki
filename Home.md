@@ -14,7 +14,7 @@
 - Contract
 - Methods
 * [Probes: OVAL Tests Supported](https://github.com/modulogrc/modSIC/wiki/OVAL-Objects-Supported)
-* modSIC Clients
+* **modSIC Clients:**
 *     [Client Console](https://github.com/modulogrc/modSIC/wiki/Client-Console)
 *     [modSIC GUI](https://github.com/modulogrc/modSIC/wiki/Client-GUI)
 * [Target Machines Configuration](https://github.com/modulogrc/modSIC/wiki/Target-machines)
