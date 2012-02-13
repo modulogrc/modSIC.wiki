@@ -15,8 +15,8 @@
 - Methods
 * [Probes: OVAL Tests Supported](https://github.com/modulogrc/modSIC/wiki/OVAL-Objects-Supported)
 * modSIC Clients
-** [Client Console](https://github.com/modulogrc/modSIC/wiki/Client-Console)
-** [modSIC GUI](https://github.com/modulogrc/modSIC/wiki/Client-GUI)
+*     [Client Console](https://github.com/modulogrc/modSIC/wiki/Client-Console)
+*     [modSIC GUI](https://github.com/modulogrc/modSIC/wiki/Client-GUI)
 * [Target Machines Configuration](https://github.com/modulogrc/modSIC/wiki/Target-machines)
 * [ToDo](https://github.com/modulogrc/modSIC/wiki/ToDo)
 * [Know Issues](https://github.com/modulogrc/modSIC/wiki/Know-Issues)
