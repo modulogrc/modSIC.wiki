@@ -6,7 +6,7 @@
 
 * [System Requirements](https://github.com/modulogrc/modSIC/wiki/System-Requirements)
 * [Installation](https://github.com/modulogrc/modSIC/wiki/Installation)
-* 1 [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
+1* [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
 * Architecture
 * **API (Service Operations):**
 1 [Connector (.NET) API](https://github.com/modulogrc/modSIC/wiki/modSiC-Connector-API-(.NET))
