@@ -8,7 +8,7 @@
 * [Installation](https://github.com/modulogrc/modSIC/wiki/Installation)
 1. [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
 * Architecture
-* API (Service Operations)
+* **API (Service Operations):**
 1. Connector (.NET) API
 2. HTTP (WCF) API
 - Contract
