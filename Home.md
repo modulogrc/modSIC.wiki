@@ -5,8 +5,8 @@
 ---
 
 * [System Requirements](https://github.com/modulogrc/modSIC/wiki/System-Requirements)
-* Installation
-1. How to Setup modSIC and Get It Running
+* [Installation](https://github.com/modulogrc/modSIC/wiki/Installation)
+1. [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
 * Architecture
 * API (Service Operations)
 1. Connector (.NET) API
@@ -15,9 +15,9 @@
 - Methods
 * Probes: OVAL Tests Supported
 * modSIC Clients
-* Client Console
-* modSIC GUI
-* Target Machines Configuration
-* ToDo
-* Know Issues
+* [Client Console](https://github.com/modulogrc/modSIC/wiki/Client-Console)
+* [modSIC GUI](https://github.com/modulogrc/modSIC/wiki/Client-GUI)
+* [Target Machines Configuration](https://github.com/modulogrc/modSIC/wiki/Target-machines)
+* [ToDo](https://github.com/modulogrc/modSIC/wiki/ToDo)
+* [Know Issues](https://github.com/modulogrc/modSIC/wiki/Know-Issues)
 * References
