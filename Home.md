@@ -4,7 +4,7 @@
 
 ---
 
-* [System Requirements][System Requirements]
+* [System Requirements](https://github.com/modulogrc/modSIC/wiki/System-Requirements)
 * Installation
 1. How to Setup modSIC and Get It Running
 * Architecture
