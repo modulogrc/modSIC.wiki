@@ -21,3 +21,4 @@
 * [ToDo](https://github.com/modulogrc/modSIC/wiki/ToDo)
 * [Know Issues](https://github.com/modulogrc/modSIC/wiki/Know-Issues)
 * References
+* [Release Notes](https://github.com/modulogrc/modSIC/wiki/Release-Notes)
