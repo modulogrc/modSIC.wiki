@@ -19,6 +19,6 @@
     * [modSIC GUI](https://github.com/modulogrc/modSIC/wiki/Client-GUI)
 * [Target Machines Configuration](https://github.com/modulogrc/modSIC/wiki/Target-machines)
 * [ToDo](https://github.com/modulogrc/modSIC/wiki/ToDo)
-* [Know Issues](https://github.com/modulogrc/modSIC/wiki/Know-Issues)
+* [Known Issues](https://github.com/modulogrc/modSIC/wiki/Know-Issues)
 * References
 * [Release Notes](https://github.com/modulogrc/modSIC/wiki/Release-Notes)
