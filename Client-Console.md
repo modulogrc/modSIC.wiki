@@ -63,14 +63,11 @@ The modSIC Client Console is a command line utility through which the user can p
 
 * An additional (optional) password for high-privilege access to the target system that uses a low-privilege credential to connect – for example, to access a Cisco router: ```-w```
 
-* Select another SSH port for Unix systems:
-```-b, --shh-port```
+* Select another SSH port for Unix systems: ```-b, --shh-port```
 
-* Display additional information in -l and -q:
-```--verbose```
+* Display additional information in -l and -q: ```--verbose```
 
-* Invoke a help screen: 
-```--help```
+* Invoke a help screen: ```--help```
 
 
 
