@@ -6,44 +6,62 @@ The modSIC Client Console is a command line utility through which the user can p
 
 * modSIC server address and port (IP:port or hostname:port):
 ```-m, --modsic```
+
 * modSIC username:
 ```-u, --username```
+
 * modSIC password:
 ```-p, --password```
+
 * Target address (IP or hostname). This is the machine that will be checked against the OVAL definitions provided:
 ```-t, --target```
+
 * Target machine username:
 ```-y, --target-username```
+
 * Target machine password:
 ```-z, target-password```
+
 * Send to collection (asynchronous). A collection ID will be displayed which can be used with the -g or -x options:
 ```-c, --collect```
+
 * Send to collection (synchronous). Wait for collection to finish:
 ```-s, --collect-sync```
+
 * Request collection results. User must provide a collection ID:
 ```-g, --get-results```
+
 * Cancel collection. User must provide a collection ID:
 ```-x, --cancel```
+
 * List collections in progress (only from your current client):
 ```-l, --list-all```
+
 * List collects in execution requested by all clients:
 ```-q, --query-all```
+
 * Path to the OVAL Definitions XML file (default="definitions.xml"):
 ```-o, --oval-definition```
+
 * Path to external variable values file (default="external-variables.xml"):
 ```-v, --external-variable```
+
 * Path to the directory containing the OVAL schema (default="xml"):
 ```-a, --oval-schema```
+
 * Save data to the specified XML file (default="system-characteristics.xml"):
 ```-d, --system-characteristics```
+
 * Save results to the specified XML file (default="results.xml"):
 ```-r, --result```
+
 * Run a Schematron validation of an OVAL Definitions file:
 ```-n, --schematron```
+
 * Run the Client Console based on preconfigured options located at ClientConsole.exe.config:
 ```-e, --preset```
-* An additional (optional) password for high-privilege access to the target system that uses a low-privilege credential to connect – for example, to access a Cisco router:
-```-w```
+
+* An additional (optional) password for high-privilege access to the target system that uses a low-privilege credential to connect – for example, to access a Cisco router: ```-w```
 
 * Select another SSH port for Unix systems:
 ```-b, --shh-port```
