@@ -50,7 +50,7 @@ The modSIC Client Console is a command line utility through which the user can p
 
 * Invoke a help screen: ```--help```
 
-
+---
 
 ## Examples
 ```
@@ -59,12 +59,10 @@ modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -t 10.1.2.3 -y user -z joe$uni
 Collection was sent successfully. The request collect ID is: collectrequests/6145
 > Send a collection request to a Linux machine on the local network using the modSIC server running on port 1024 in the local machine.
 
-
 ```
 modsic -m localhost:8000 -u <USER> -p <PASSWORD> -l collectrequests/6145
 ```
 > Query the modSIC server running on port 8000 in the local machine for running collections. In this case, there is only one collection in progress.
-
 
 ```
 modsic -m localhost:1024 -u admin -p Pa$$w@rd -g collectrequests/6145
@@ -84,6 +82,8 @@ modsic -c -e iis
 modsic -s -m <SERVER>:1024 -u <USER> -p <PASSWORD> -t 10.1.0.125 -y <CONNECTION USER> -z <CONNECTIONPASSWORD> -o c:\<PATH>\modulo-ios122-oval.xml -w <HIGH PASSWORD>
 ```
 > Send a synchronous collection request to a Cisco iOS machine with the connection credential and the "ENABLE" password to the assessment.
+
+---
 
 ## Examples of preconfigured parameters in ClientConsole.exe.config
 
