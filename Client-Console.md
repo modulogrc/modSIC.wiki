@@ -44,7 +44,7 @@ The modSIC Client Console is a command line utility through which the user can p
 ```-e, --preset```
 * An additional (optional) password for high-privilege access to the target system that uses a low-privilege credential to connect – for example, to access a Cisco router:
 ```-w```
-*Select another SSH port for Unix systems:
+* Select another SSH port for Unix systems:
 ```-b, --shh-port```
 * Display additional information in -l and -q:
 ```--verbose```
@@ -60,23 +60,23 @@ Send a collection request to a Linux machine on the local network using the modS
 
 
 ```modsic.exe -m localhost:8000 -u <USER> -p <PASSWORD> -l collectrequests/6145```
-Query the modSIC server running on port 8000 in the local machine for running collections. In this case, there is only one collection in progress.
+> Query the modSIC server running on port 8000 in the local machine for running collections. In this case, there is only one collection in progress.
 
 
 ```modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -g collectrequests/6145
-Saving OVAL Results...
+> Saving OVAL Results...
 The OVAL Results document was saved in results.xml.```
 Obtain the results of a collection. The -g parameter verify all client's requests, with the collection ID that was returned when the collection was requested is sent.
 
 
 ```modsic.exe -c -e iis```
-Send a collection request to the modSIC server based on preconfigured parameters in the file "iis", such as target machine, credentials, and Definitions file.
+> Send a collection request to the modSIC server based on preconfigured parameters in the file "iis", such as target machine, credentials, and Definitions file.
 
 
 ```modsic.exe -s -m <SERVER>:1024 -u <USER> -p <PASSWORD> -t 10.1.0.125 -y <CONNECTION USER> -z <CONNECTION PASSWORD> -o c:\<PATH>\modulo-ios122-oval.xml -w <HIGH PASSWORD>```
-Send a synchronous collection request to a Cisco iOS machine with the connection credential and the "ENABLE" password to the assessment.
+> Send a synchronous collection request to a Cisco iOS machine with the connection credential and the "ENABLE" password to the assessment.
 
-Examples of preconfigured parameters in ClientConsole.exe.config
+*** Examples of preconfigured parameters in ClientConsole.exe.config
 
 ```xml
  <ServerSection>    
