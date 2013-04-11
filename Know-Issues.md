@@ -111,6 +111,16 @@ Please follow the steps below for one of the possible solutions to this problem:
 
 ## Known Issues for Cisco iOS Target Machines:
 
+
+### 1. Assessment User with specific credentials for ENABLE password:
+
+> During an assessment, if the Cisco IOS user automatically enters in the ENABLE MODE after the Telnet Logon and insist to fill the optional parameter "Adm. Password", modSIC will display the following error message
+
+```
+Error: 
+Failed to enable: unexpected output
+```
+
 ***
 
  
