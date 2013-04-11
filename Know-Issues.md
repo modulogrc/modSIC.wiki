@@ -109,12 +109,12 @@ Please follow the steps below for one of the possible solutions to this problem:
 
 ***
 
-## Known Issues for Cisco iOS Target Machines:
+## Known Issues with Cisco iOS Target Machines:
 
 
-### 1. Assessment User with specific credentials for ENABLE password:
+### 1. Assessment user with specific credentials for the ENABLE password:
 
-> During an assessment, if the Cisco IOS user automatically enters in the ENABLE MODE after the Telnet Logon and insist to fill the optional parameter "Adm. Password", modSIC will display the following error message:
+> During an assessment, if the Cisco IOS user automatically enters ENABLE mode after logging via Telnet and completes the optional parameter "Adm. Password", modSIC will display the following error message:
 
 ```
 Error: 
