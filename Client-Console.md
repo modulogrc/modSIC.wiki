@@ -89,10 +89,10 @@ modsic -s -m <SERVER>:1024 -u <USER> -p <PASSWORD> -t 10.1.0.125 -y <CONNECTION 
 
 ```xml
  <ServerSection>    
-    <modSIC address="localhost:1024" username="admin" password="********"/>
-                <collects>
-                               <add name="iis" target="10.1.0.777" username="user" password="********"  definitions="C:\OvalDefinitions\iis6-oval.xml"/>
-                               <add name="xp" target="10.1.0.666" username="user" password="********" definitions="C:\OvalDefinitions\XP-oval.xml"/>
-                </collects>
+   <modSIC address="localhost:1024" username="admin" password="********"/>
+   <collects>
+      <add name="iis" target="10.1.0.777" username="user" password="********"  definitions="C:\OvalDefinitions\iis6-oval.xml"/>
+      <add name="xp" target="10.1.0.666" username="user" password="********" definitions="C:\OvalDefinitions\XP-oval.xml"/>
+   </collects>
   </ServerSection>
 ```
