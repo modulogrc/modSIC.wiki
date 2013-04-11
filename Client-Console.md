@@ -24,8 +24,10 @@ The modSIC Client Console is a command line utility through which the user can p
 ```-g, --get-results```
 * Cancel collection. User must provide a collection ID:
 ```-x, --cancel```
-* List collections in progress:
+* List collections in progress (only from your current client):
 ```-l, --list-all```
+* List collects in execution requested by all clients:
+```-q, --query-all```
 * Path to the OVAL Definitions XML file (default="definitions.xml"):
 ```-o, --oval-definition```
 * Path to external variable values file (default="external-variables.xml"):
@@ -42,29 +44,33 @@ The modSIC Client Console is a command line utility through which the user can p
 ```-e, --preset```
 * An additional (optional) password for high-privilege access to the target system that uses a low-privilege credential to connect – for example, to access a Cisco router:
 ```-w```
+*Select another SSH port for Unix systems:
+```-b, --shh-port```
+* Display additional information in -l and -q:
+```--verbose```
 * Invoke a help screen:
 ```--help```
 
 
 
 ## Examples
-```modsic.exe -m localhost:1000 -u admin -p Pa$$w@rd -t 10.1.2.3 -y user -z joe$unixPa$$ -o c:\<PATH>\RM7-scap-fedora13-oval-server-profile.xml -a C:\Users\joeblow\oval-5.9.1\xml -c 
-Collection was sent successfully. The request collect ID is: collectrequests/6145```
-Send a collection request to a Linux machine on the local network using the modSIC server running on port 8000 in the local machine.
+```modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -t 10.1.2.3 -y user -z joe$unixPa$$ -o c:\<PATH>\RM7-scap-fedora13-oval-server-profile.xml -a C:\Users\joeblow\oval-5.9.1\xml -c```
+> Collection was sent successfully. The request collect ID is: collectrequests/6145
+Send a collection request to a Linux machine on the local network using the modSIC server running on port 1024 in the local machine.
 
 
 ```modsic.exe -m localhost:8000 -u <USER> -p <PASSWORD> -l collectrequests/6145```
 Query the modSIC server running on port 8000 in the local machine for running collections. In this case, there is only one collection in progress.
 
 
-```modsic.exe -m localhost:1000 -u admin -p Pa$$w@rd -g collectrequests/6145
+```modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -g collectrequests/6145
 Saving OVAL Results...
 The OVAL Results document was saved in results.xml.```
-Obtain the results of a collection. With the -g parameter, the collection ID that was returned when the collection was requested is sent.
+Obtain the results of a collection. The -g parameter verify all client's requests, with the collection ID that was returned when the collection was requested is sent.
 
 
 ```modsic.exe -c -e iis```
-Send a collection request to the modSIC server based on preconfigured parameters, such as target machine, credentials, and Definitions file.
+Send a collection request to the modSIC server based on preconfigured parameters in the file "iis", such as target machine, credentials, and Definitions file.
 
 
 ```modsic.exe -s -m <SERVER>:1024 -u <USER> -p <PASSWORD> -t 10.1.0.125 -y <CONNECTION USER> -z <CONNECTION PASSWORD> -o c:\<PATH>\modulo-ios122-oval.xml -w <HIGH PASSWORD>```
