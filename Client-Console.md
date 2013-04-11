@@ -56,12 +56,13 @@ The modSIC Client Console is a command line utility through which the user can p
 ```
 modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -t 10.1.2.3 -y user -z joe$unixPa$$ -o c:\<PATH>\RM7-scap-fedora13-oval-server-profile.xml -a C:\Users\joeblow\oval-5.9.1\xml -c
 ```
-
 Collection was sent successfully. The request collect ID is: collectrequests/6145
 > Send a collection request to a Linux machine on the local network using the modSIC server running on port 1024 in the local machine.
 
 
-```modsic.exe -m localhost:8000 -u <USER> -p <PASSWORD> -l collectrequests/6145```
+```
+modsic.exe -m localhost:8000 -u <USER> -p <PASSWORD> -l collectrequests/6145
+```
 > Query the modSIC server running on port 8000 in the local machine for running collections. In this case, there is only one collection in progress.
 
 
