@@ -59,7 +59,7 @@ modSIC Service was developed to do remote assessments. If the server where modSI
 
 ***
 
-### 3. Common issues trying to get <auditeventpolicysubcategories_object>
+### 3. Common issues trying to get **auditeventpolicysubcategories_object**
 
 > In order to collect Oval auditeventpolicysubcategories_objects, you should enable the "Remote Registry" service and give the assessment user read-only permissions to the Hive Key: HKLM\security registry.
 
