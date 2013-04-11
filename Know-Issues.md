@@ -57,6 +57,21 @@ Depending on your OVAL Definitions, you may receive the error message below in t
 
 modSIC Service was developed to do remote assessments. If the server where modSIC is installed has been included in the scope of analysis, a separate collector server with modSIC installed or some other OVAL interpreter must be used.
 
+***
+
+### 3. Common issues trying to get <auditeventpolicysubcategories_object>
+
+> In order to collect Oval auditeventpolicysubcategories_objects, you should enable the "Remote Registry" service and give the assessment user read-only permissions to the Hive Key: HKLM\security registry.
+
+If the assessment user doesn't have access to the target machine or read permissions on Hive Key: HKLM\security registry, modSIC will display the following message:
+```
+[AuditEventPolicySubcategoriesObjectCollector] - This item could not be collected: 'ERROR: Access is denied.' 
+```
+
+If the Remote Registry Service is not running in Windows target machine, modSIC will display the following message:
+```
+[AuditEventPolicySubcategoriesObjectCollector] - This item could not be collected: 'ERROR: The network path was not found.'
+```
 
 ***
 
