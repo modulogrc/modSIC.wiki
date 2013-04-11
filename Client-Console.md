@@ -44,17 +44,22 @@ The modSIC Client Console is a command line utility through which the user can p
 ```-e, --preset```
 * An additional (optional) password for high-privilege access to the target system that uses a low-privilege credential to connect – for example, to access a Cisco router:
 ```-w```
+
 * Select another SSH port for Unix systems:
 ```-b, --shh-port```
+
 * Display additional information in -l and -q:
 ```--verbose```
- * Invoke a help screen: 
+
+* Invoke a help screen: 
 ```--help```
 
 
 
 ## Examples
-```modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -t 10.1.2.3 -y user -z joe$unixPa$$ -o c:\<PATH>\RM7-scap-fedora13-oval-server-profile.xml -a C:\Users\joeblow\oval-5.9.1\xml -c```
+```modsic.exe -m localhost:1024 -u admin -p Pa$$w@rd -t 10.1.2.3 -y user -z joe$unixPa$$ -o 
+c:\<PATH>\RM7-scap-fedora13-oval-server-profile.xml -a C:\Users\joeblow\oval-5.9.1\xml -c```
+
 Collection was sent successfully. The request collect ID is: collectrequests/6145
 > Send a collection request to a Linux machine on the local network using the modSIC server running on port 1024 in the local machine.
 
