@@ -5,11 +5,14 @@
 * [Bug Fix] Support for Cisco IOS users without requiring credentials for the ENABLE command.
 * [Bug Fix] Fixed problems with Regex that limited the use of multiline behavior.
 * [Bug Fix] Fixed some permission issues under <accesstoken_test>.
+
 1. Changed the SharpSSH by the SSH.NET to support many different cipher algorithms.
 2. Tested against Windows 8 target machines. It's important to allow the assessment user to run remote WMI queries (disabled by default on Windows 8).
 
 **Attention!** github is no longer supporting the binary downloads section. From now on, all modSIC installation packages will be available at modsic.org.
 [**Download the binary file here**](http://www.modsic.org/wp-content/uploads/2013/04/modSIC1.8.3.zip)
+
+***
 
 ## modSIC 1.7.4
 
