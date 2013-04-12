@@ -26,7 +26,7 @@ http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 NLog
 https://raw.github.com/jkowalski/NLog/master/LICENSE.txt
 
-Npgsql (driver para postgres)
+Npgsql (postgresql Driver )
 http://opensource.org/licenses/bsd-license.php
 
 Quartz
@@ -41,12 +41,11 @@ http://opensource.org/licenses/bsd-license.php
 SSH.NET
 https://sshnet.codeplex.com/license
 
-Thinktecture.IdentityModel (a gente usa isso para obter o certificado da store do Windows)
+Thinktecture.IdentityModel
 https://identitymodel.codeplex.com/license
 
 Topshelf
-Link da Licença tá quebrado: https://github.com/Topshelf/Topshelf/blob/master/LICENSE
-Link do projeto: https://github.com/Topshelf/Topshelf/wiki
+https://github.com/Topshelf/Topshelf/blob/master/LICENSE
 
 Unity
 http://opensource.org/licenses/ms-pl
