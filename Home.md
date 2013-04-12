@@ -4,15 +4,17 @@
 
 ---
 
-* [System Requirements](https://github.com/modulogrc/modSIC/wiki/System-Requirements)
-* [Installation](https://github.com/modulogrc/modSIC/wiki/Installation)
-    1. [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
-* Architecture
+* Startup:
+    1. [System Requirements](https://github.com/modulogrc/modSIC/wiki/System-Requirements)
+    2. [Installation](https://github.com/modulogrc/modSIC/wiki/Installation)
+    3. [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
+* Architecture:
+    1. [3th Party Softwares](https://github.com/modulogrc/modSIC/wiki/3th-Party)
 * API (Service Operations):
     1. [.NET Connector](https://github.com/modulogrc/modSIC/wiki/.NET-Connector)
     2. HTTP (WCF) API
-     - Contract
-     - Methods
+      - Contract
+      - Methods
 * [Probes: OVAL Tests Supported](https://github.com/modulogrc/modSIC/wiki/OVAL-Objects-Supported)
 * modSIC Clients:
     * [Client Console](https://github.com/modulogrc/modSIC/wiki/Client-Console)
