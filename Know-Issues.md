@@ -73,6 +73,18 @@ If the Remote Registry Service is not running on the Windows target machine, mod
 [AuditEventPolicySubcategoriesObjectCollector] - This item could not be collected: 'ERROR: The network path was not found.'
 ```
 
+### 4. Firewall Rules Message Issues:
+
+Caso o ativo alvo seja um sistema operacional Windows e esteja com regras de firewall que impossibilitem acesso às queries WMI, RPC Service ou o compartilhamento de arquivos (Cifs) diversas mensagens de erro poderão ser exibidas pelo modSIC Service durante o assessment.
+
+Um exemplo que muitas vezes leva a um diagnóstico errado do problema acontece quando não é possível realizar autenticação via WMI:
+
+```
+[WMIConnectionProvider] - Error while trying to connect to '<TARGET HOST>': Invalid Credentials (domain = /username = <TARGET USER NAME> FullyQualified:.\<TARGET USER NAME>
+```
+
+
+
 ***
 
 ## Known Issues for ORACLE DB Target Machines:
