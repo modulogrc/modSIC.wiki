@@ -39,6 +39,8 @@ Next, go to configuration>system.serviceModel>services>service>host>baseAddresse
   </system.serviceModel>
 ```
 
+===
+
 ## Using a SSL connection
 
 To use SSL, the system administrator needs to register a certificate on the correct port (port 8443 is used in this example).
@@ -90,6 +92,8 @@ _These lines are already in the app.conf file. Simply comment the HTTP ```<syste
 
 **Next, restart the service for the changes to take effect.**
 
+===
+
 ## Changing modSIC's Collector Service Username/Password
 The default username and password for modSIC are ```admin/Pa$$w@rd```. The password is stored as a hash in app.conf. The **UsersSectionBuilder** utility can add, remove, and change passwords in this file. Users can also generate a new ```username/password``` pair and insert them manually in app.conf.
 
@@ -124,6 +128,8 @@ modSIC configuration file.
 Alternatively, if you want to keep the existing username, simply copy the
 line beginning with '<add name...' and add it under the existing one.
 
+===
+
 ## Enabling RavenDB's Web Interface
 ModSIC uses RavenDB to store assessment requests and results.
 
@@ -147,10 +153,12 @@ Don't forget to select a value for _webUIPort_ even if _ravendb webUIEnabled="fa
 
 **Restart the service for the changes to take effect.**
 
+===
+
 ## Setting up the Log file:
 ModSIC uses [NLog](http://nlog-project.org/) to register Log events of its service's execution.
 
-By default, the modSIC Service Log Level is **Error** at the file **<modSIC Instalation Folder>\modSIC Service\f1.log**
+By default, the modSIC Service Log Level is **Error** at the file **```<installation directory>\modSIC Service\f1.config```**
 
 Each log message has associated log level, which identifies how important/detailed the message is. NLog can route log messages based primarily on their logger name and log level.
 NLog supports the following [log levels](https://github.com/nlog/nlog/wiki/Log-levels):
@@ -162,6 +170,27 @@ NLog supports the following [log levels](https://github.com/nlog/nlog/wiki/Log-l
 5. Error - error messages
 6. Fatal - very serious errors
 
+You can set those parameters at **```<installation directory>\modSIC Service\NLog.config```** and changing the **minlevel** attribute:
 
+```xml
+...  
+   <targets>
+    <target xsi:type="AsyncWrapper" name="AsyncLog">
+      <target xsi:type="OutputDebugString">
+        <layout xsi:type="SimpleLayout"/>
+      </target>
+    </target>
+
+    <target name="ColoredConsole" xsi:type="ColoredConsole" />
+    <target name="File" xsi:type="File" fileName="f1.log" />
+  </targets>
+
+  <rules>
+    <logger name="*" minlevel="error" writeTo="File"/>
+  </rules>
+</nlog>
+```
 
 **Restart the service for the changes to take effect.**
+
+===
