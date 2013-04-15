@@ -170,7 +170,7 @@ NLog supports the following [log levels](https://github.com/nlog/nlog/wiki/Log-l
 5. Error - error messages
 6. Fatal - very serious errors
 
-You can set those parameters at **```<installation directory>\modSIC Service\NLog.config```** and changing the **minlevel** attribute:
+You can set those parameters at **```<installation directory>\modSIC Service\NLog.config```**, changing the **minlevel** attribute:
 
 ```xml
 ...  
