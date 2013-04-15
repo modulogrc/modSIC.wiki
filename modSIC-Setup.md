@@ -146,3 +146,22 @@ Under configuration>ServiceConfigurationSection, change the value of ravendb web
 Don't forget to select a value for _webUIPort_ even if _ravendb webUIEnabled="false"_.
 
 **Restart the service for the changes to take effect.**
+
+## Setting up the Log file:
+ModSIC uses [NLog](http://nlog-project.org/) to register Log events of its service's execution.
+
+By default, the modSIC Service Log Level is **Error** at the file **<modSIC Instalation Folder>\modSIC Service\f1.log**
+
+Each log message has associated log level, which identifies how important/detailed the message is. NLog can route log messages based primarily on their logger name and log level.
+NLog supports the following [log levels](https://github.com/nlog/nlog/wiki/Log-levels):
+
+1. Trace - very detailed logs, which may include high-volume information such as protocol payloads. This log level is typically only enabled during development
+2. Debug - debugging information, less detailed than trace, typically not enabled in production environment.
+3. Info - information messages, which are normally enabled in production environment
+4. Warn - warning messages, typically for non-critical issues, which can be recovered or which are temporary failures
+5. Error - error messages
+6. Fatal - very serious errors
+
+
+
+**Restart the service for the changes to take effect.**
