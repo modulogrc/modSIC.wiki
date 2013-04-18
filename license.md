@@ -1,7 +1,7 @@
 # License
 ===
 
-modSIC uses a three-clause BSD license. Its installation package comes with other open source solutions, which are listed below.
+modSIC uses a three-clause BSD license. Its installation package comes with other open source solutions, which are listed in the link below.
 
 ## Copyright © 2013 Modulo Security LLC.
 __All rights reserved.__
