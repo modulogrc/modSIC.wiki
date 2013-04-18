@@ -8,8 +8,6 @@
     1. [System Requirements](https://github.com/modulogrc/modSIC/wiki/System-Requirements)
     2. [Installation](https://github.com/modulogrc/modSIC/wiki/Installation)
     3. [How to Setup modSIC and Get It Running](https://github.com/modulogrc/modSIC/wiki/modSIC-Setup)
-* Architecture:
-    1. [3th Party Softwares](https://github.com/modulogrc/modSIC/wiki/3th-Party)
 * API (Service Operations):
     1. [.NET Connector](https://github.com/modulogrc/modSIC/wiki/.NET-Connector)
     2. HTTP (WCF) API
@@ -24,3 +22,5 @@
 * [Known Issues](https://github.com/modulogrc/modSIC/wiki/Know-Issues)
 * References
 * [Release Notes](https://github.com/modulogrc/modSIC/wiki/Release-Notes)
+* [License](https://github.com/modulogrc/modSIC/wiki/license)
+* [3th Party Softwares](https://github.com/modulogrc/modSIC/wiki/3th-Party)
