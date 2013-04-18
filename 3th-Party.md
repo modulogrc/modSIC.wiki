@@ -1,9 +1,9 @@
-# 3th Party Software Licenses
+# Third-Party Software Licenses
 ===
 
-Como outros projetos de softwares open source, o modSIC lança mão de diversas ferramentas e bibliotecas em sua solução.
-Todos os softwares de terceiros embarcados no instalador também são open source e as suas licenças específicas podem ser consultadas abaixo no link de cada projeto: 
+Similarly to other open source software projects, modSIC uses several tools and libraries in its solution.
 
+All third-party software included in the installer is also open source and their specific licenses can be found below, through the link to each project:
  
 Command Line Parser Libary
 http://commandline.codeplex.com/license
