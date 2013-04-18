@@ -28,13 +28,13 @@ http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 NLog
 https://raw.github.com/jkowalski/NLog/master/LICENSE.txt
 
-Npgsql (postgresql Driver )
+Npgsql
 http://opensource.org/licenses/bsd-license.php
 
 Quartz
 http://quartznet.sourceforge.net/license.html
 
-RavenDB (Embedded)
+RavenDB
 http://ravendb.net/licensing
 
 Rhino.Mocks
