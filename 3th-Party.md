@@ -4,6 +4,7 @@
 Similarly to other open source software projects, modSIC uses several tools and libraries in its solution.
 
 All third-party software included in the installer is also open source and their specific licenses can be found below, through the link to each project:
+
 ===
 
 Command Line Parser Libary
