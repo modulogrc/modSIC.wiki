@@ -75,9 +75,9 @@ If the Remote Registry Service is not running on the Windows target machine, mod
 
 ### 4. Firewall Rules Message Issues:
 
-Caso o ativo alvo seja um sistema operacional Windows e esteja com regras de firewall que impossibilitem acesso às queries WMI, RPC Service ou o compartilhamento de arquivos (Cifs) diversas mensagens de erro poderão ser exibidas pelo modSIC Service durante o assessment.
+If the target asset is a Windows operating system and has firewall rules that inhibit access to WMI and RPC Service queries or file sharing (Cifs), several error messages may be displayed by modSIC during the assessment.
 
-Um exemplo que muitas vezes leva a um diagnóstico errado do problema acontece quando não é possível realizar autenticação via WMI:
+An instance that many times leads to an erroneous diagnosis of the problem is when authentication via WMI is not possible:
 
 ```
 [WMIConnectionProvider] - Error while trying to connect to '<TARGET HOST>': Invalid Credentials (domain = /username = <TARGET USER NAME> FullyQualified:.\<TARGET USER NAME>
