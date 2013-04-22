@@ -3,7 +3,7 @@
 By default, modSIC only accepts HTTP connections over port 1024.
 
 
-To configure the service's IP address (or host name) and select which port it will run on, edit the **app.config** file in the **```<installation directory>\CollectorServerConsole```** folder. 
+To configure the service's IP address (or host name) and select which port it will run on, edit the **modsicsrv.exe.config** file in the **```<installation directory>\modSIC Service```** folder. 
 
 Next, go to configuration>system.serviceModel>services>service>host>baseAddresses and modify the following: ```<add baseAddress="<pathtoservice>"/>```. See below for the default HTTP configuration:
 
@@ -158,7 +158,7 @@ Don't forget to select a value for _webUIPort_ even if _ravendb webUIEnabled="fa
 ## Setting up the Log file:
 ModSIC uses [NLog](http://nlog-project.org/) to register Log events of its service's execution.
 
-By default, the modSIC Service Log Level is **Error** at the file **```<installation directory>\modSIC Service\f1.config```**
+By default, the modSIC Service Log Level is **Error** at the file **```<installation directory>\modSIC Service\NLog.config```**
 
 Each log message has associated log level, which identifies how important/detailed the message is. NLog can route log messages based primarily on their logger name and log level.
 NLog supports the following [log levels](https://github.com/nlog/nlog/wiki/Log-levels):
