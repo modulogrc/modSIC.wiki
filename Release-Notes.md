@@ -1,3 +1,24 @@
+## modSIC 1.8.5
+
+* [Bug Fix] Fix the modSIC probe that checks for the Cisco IOS version and its platform.
+
+[***Download the installer here***](http://www.modsic.org/wp-content/uploads/2013/05/modSIC1.8.5.zip)
+
+***
+
+## modSIC 1.8.4
+
+This week a new version of the modSIC Service was released with the following improvements:
+
+1. Optimization of the logging process: errors when collecting System Information are audited.
+2. Support for Behavior Singleline in filecontent_object without conflicting with Behavior Multiline.
+
+Note: Modulo Risk Manager users must obtain and install the latest knowledge packages before using this version of modSIC.
+
+[***Download the installer here***](http://www.modsic.org/wp-content/uploads/2013/04/modSIC1.8.4.zip)
+
+***
+
 ## modSIC 1.8.3
 
 * [Bug Fix] <auditeventpolicysubcategories_test> now collects the remote target properly. In the Windows target machine, enable the "Remote Registry" service and give the assessment user read-only permissions to the Hive Key: HKLM\security registry;
