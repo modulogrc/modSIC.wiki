@@ -1,6 +1,6 @@
 ## modSIC 1.8.5
 
-* [Bug Fix] Fix the modSIC probe that checks for the Cisco IOS version and its platform.
+* [Bug Fix] The modSIC probe that checks for the Cisco IOS version and its platform was fixed.
 
 [***Download the installer here***](http://www.modsic.org/wp-content/uploads/2013/05/modSIC1.8.5.zip)
 
