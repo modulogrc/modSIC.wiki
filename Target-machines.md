@@ -7,7 +7,7 @@ In order to modSIC make a remote assessment on those systems the following confi
 
 ### For Windows
 Enable WMI (Windows Management Instrumentation)
-Start the RPC service and open the necessary ports for this service abd the SMB.
+Start the RPC service and open the necessary ports for this service and the SMB.
 (http://www.poweradmin.com/help/enableWMI.aspx)
 
 
